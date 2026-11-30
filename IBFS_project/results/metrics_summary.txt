@@ -1,0 +1,26 @@
+MDIB Single-View Experiment Results (Wine Dataset)
+==================================================
+Hyperparameters: epochs=300, batch_size=10, lr=0.001, beta=0.05, alpha=1.01, concrete_temp=0.2, threshold=0.5
+Final Train Loss: total=0.1551, ce=0.0859, H(Z)=1.3848
+
+Selected Features (5/13): ['color_intensity', 'flavanoids', 'magnesium', 'ash', 'od280/od315_of_diluted_wines']
+
+Test Metrics (Soft-Masked MDIB):
+  Accuracy          : 0.9444
+  Precision (Macro) : 0.9505
+  Recall (Macro)    : 0.9429
+  F1-Score (Macro)  : 0.9453
+  Confusion Matrix  :
+[[12  0  0]
+ [ 1 13  0]
+ [ 0  1  9]]
+
+Test Metrics (Hard-Masked Selected Subset, 5 features):
+  Accuracy          : 0.9444
+  Precision (Macro) : 0.9484
+  Recall (Macro)    : 0.9484
+  F1-Score (Macro)  : 0.9484
+  Confusion Matrix  :
+[[11  1  0]
+ [ 1 13  0]
+ [ 0  0 10]]

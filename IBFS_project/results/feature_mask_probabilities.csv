@@ -1,0 +1,14 @@
+feature_name,dropout_prob_p,keep_probability,selected
+color_intensity,0.09431834,0.90568167,True
+flavanoids,0.16999012,0.8300099,True
+magnesium,0.3083804,0.69161963,True
+ash,0.32224813,0.6777519,True
+od280/od315_of_diluted_wines,0.49491405,0.50508595,True
+total_phenols,0.5110074,0.48899257,False
+proline,0.7240792,0.2759208,False
+alcohol,0.7585318,0.24146819,False
+nonflavanoid_phenols,0.768706,0.23129398,False
+malic_acid,0.8611033,0.1388967,False
+hue,0.8679761,0.13202387,False
+proanthocyanins,0.88266265,0.117337346,False
+alcalinity_of_ash,0.9039979,0.0960021,False
