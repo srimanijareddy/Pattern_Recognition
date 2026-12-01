@@ -77,3 +77,22 @@ class MvMDIB(nn.Module):
         fused = sum(w * z for w, z in zip(weights, representations))
         logits = self.classifier(fused)
         return logits, keep_probs, weights, representations
+
+
+def train_mv_mdib(
+    X_train,
+    y_train,
+    X_test,
+    feature_names,
+    random_state: int = 42,
+) -> dict:
+    """Dashboard integration entry point delegating to train_mv_mdib.train_mv_mdib."""
+    from train_mv_mdib import train_mv_mdib as _train_mv_mdib
+
+    return _train_mv_mdib(
+        X_train=X_train,
+        y_train=y_train,
+        X_test=X_test,
+        feature_names=feature_names,
+        random_state=random_state,
+    )
