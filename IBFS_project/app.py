@@ -555,6 +555,7 @@ def render_mdib_page(data: PreparedWineData) -> None:
     if st.button("Train MDIB", type="primary", key="btn_train_mdib"):
         with st.spinner("Running mdib_model.train_mdib..."):
             handle_train_optional_model("mdib", data)
+            st.rerun()
 
     mdib_error = st.session_state.get("mdib_error")
     mdib_result = st.session_state.get("mdib_result")
@@ -663,6 +664,7 @@ def render_mv_mdib_page(data: PreparedWineData) -> None:
     if st.button("Train Mv-MDIB", type="primary", key="btn_train_mv_mdib"):
         with st.spinner("Running mv_mdib_model.train_mv_mdib..."):
             handle_train_optional_model("mv_mdib", data)
+            st.rerun()
 
     mv_error = st.session_state.get("mv_mdib_error")
     mv_result = st.session_state.get("mv_mdib_result")
